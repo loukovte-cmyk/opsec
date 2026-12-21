@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><title>OathNet Intelligence</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">O</span><div><strong>OATHNET</strong><small>INTELLIGENCE</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <button class="nav active" data-panel="overview">◫ <span>Overview</span></button>
+  <button class="nav" data-panel="breach">⌕ <span>Breach intelligence</span></button>
+  <button class="nav" data-panel="stealer">◈ <span>Stealer intelligence</span></button>
+  <button class="nav" data-panel="victims">▤ <span>Victim intelligence</span></button>
+  <button class="nav" data-panel="monitoring">◎ <span>Monitoring</span></button>
+  <button class="nav" data-panel="exports">⇩ <span>Reports & exports</span></button>
+  <div class="sidebar-bottom"><i></i><span>Browser-only mode</span><small>No key persistence</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumb">Overview</b></div><div class="top-right"><span class="secure">● SESSION-ONLY KEY</span><div class="avatar">ON</div></div></header>
+<section class="panel active-panel" id="overview">
+  <div class="eyebrow">OATHNET / INTELLIGENCE PLATFORM</div>
+  <div class="heading-row"><div><h1>Overview</h1><p class="muted">Exposure intelligence at a glance.</p></div><span class="pill">GITHUB PAGES EDITION</span></div>
+  <div class="hero"><div><div class="eyebrow">INTELLIGENCE WORKSPACE</div><h2>See the exposure.<br><em>Understand the risk.</em></h2><p>Run authorised exposure checks and review source-level findings in one workspace.</p><button class="primary" id="heroSearch">Start a search →</button></div><div class="orb"><div class="orb-core">O</div></div></div>
+  <div class="stats">
+    <article class="stat"><span class="stat-label">LATEST MATCHES</span><strong id="statTotal">—</strong><small>Latest query total</small></article>
+    <article class="stat"><span class="stat-label">API RESPONSE</span><strong id="statTime">—</strong><small>Request duration</small></article>
+    <article class="stat"><span class="stat-label">API KEY</span><strong id="keyStatus" class="warn">Not entered</strong><small>Held in memory only</small></article>
+  </div>
+  <div class="section-head"><h3>API connection</h3><p class="muted">Paste your key for this tab only. It will not be saved.</p></div>
+  <div class="key-card"><input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="Paste OathNet API key"><button class="secondary" id="toggleKey">Show</button><button class="primary" id="useKey">Use key</button><button class="ghost" id="clearKey">Clear</button></div>
+  <div class="notice warning">Security: OathNet recommends keeping API keys server-side. In this no-backend version, your key is entered manually and sent from your browser directly to OathNet. Do not use this on a shared or untrusted device.</div>
+  <div class="section-head" style="margin-top:28px"><h3>Quick search</h3><p class="muted">Only search identifiers you own or are authorised to assess.</p></div>
+  <div class="search-card"><span class="search-icon">⌕</span><input id="overviewQuery" placeholder="Your email, username or authorised domain"><button class="primary" id="overviewRun">Search exposure</button></div>
+</section>
+<section class="panel" id="breach">
+  <div class="eyebrow">SEARCH / BREACH DATABASES</div><h1>Breach intelligence</h1><p class="muted">Search the OathNet breach index.</p>
+  <div class="search-card large"><span class="search-icon">⌕</span><input id="breachQuery" placeholder="Email, username or domain"><button class="primary" id="breachRun">Run search</button></div>
+  <div id="searchState" class="muted state">Enter your API key on Overview, then run a search.</div><div id="results" class="results hidden"></div>
+</section>
+<section class="panel" id="stealer"><div class="eyebrow">INTELLIGENCE / STEALER</div><h1>Stealer intelligence</h1><p class="muted">Safe, redacted exposure summaries.</p><div class="empty"><div>◈</div><h3>Not connected yet</h3><p>This module is not wired up in this static starter. Sensitive credential values, cookies, tokens and raw stealer logs will not be displayed.</p></div></section>
+<section class="panel" id="victims"><div class="eyebrow">INTELLIGENCE / VICTIMS</div><h1>Victim intelligence</h1><p class="muted">Incident metadata and exposure summaries.</p><div class="empty"><div>▤</div><h3>Not connected yet</h3><p>Raw victim files, browser data, credentials, cookies and tokens are excluded from this dashboard.</p></div></section>
+<section class="panel" id="monitoring"><div class="eyebrow">AUTOMATION / MONITORING</div><h1>Monitoring</h1><p class="muted">Exposure monitoring for assets you control.</p><div class="empty"><div>◎</div><h3>Not connected yet</h3><p>Scanner management can be added after confirming the exact endpoint permissions and account plan.</p></div></section>
+<section class="panel" id="exports"><div class="eyebrow">REPORTING / EXPORTS</div><h1>Reports & exports</h1><p class="muted">Privacy-conscious summaries.</p><div class="empty"><div>⇩</div><h3>No reports yet</h3><p>Export workflows are not enabled in this static starter.</p></div></section>
+<footer>OATHNET INTELLIGENCE <span>•</span> Independent interface · API access subject to your OathNet plan</footer>
+</main><script src="app.js"></script>
+</body></html>
